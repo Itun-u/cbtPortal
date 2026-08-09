@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "project1-faf8e",
+    "cbtportal": "cbtportal-b3845"
+  },
+  "targets": {},
+  "etags": {}
+}

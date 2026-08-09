@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #0b3d91, #1266d6);
+}
+
+.result-container {
+    width: 100%;
+    padding: 20px;
+}
+
+.result-card {
+    max-width: 550px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 50px 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: #16a34a;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.result-card h1 {
+    color: #172033;
+
+    margin-bottom: 10px;
+}
+
+.message {
+    color: #64748b;
+
+    margin-bottom: 30px;
+}
+
+.score-box {
+    background: #f1f6ff;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    margin-bottom: 30px;
+}
+
+.score-box p:first-child {
+    color: #64748b;
+
+    font-weight: bold;
+}
+
+.score-box h2 {
+    font-size: 50px;
+
+    color: #1266d6;
+
+    margin: 10px 0;
+}
+
+#percentage {
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #16a34a;
+}
+
+#dashboardBtn {
+    border: none;
+
+    background: #1266d6;
+
+    color: white;
+
+    padding: 14px 30px;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#dashboardBtn:hover {
+    background: #0b3d91;
+}

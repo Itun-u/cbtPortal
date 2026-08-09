@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    min-height: 100vh;
+    color: #1f2937;
+}
+
+header {
+    height: 75px;
+    background: linear-gradient(135deg, #0b3d91, #1266d6);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+#logoutBtn {
+    background: white;
+    color: #0b3d91;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    background: #e9eef8;
+}
+
+main {
+    padding: 60px;
+}
+
+.dashboard {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.dashboard h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+#userEmail {
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+.exam-card {
+    background: white;
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #1266d6;
+}
+
+.exam-card h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.exam-card p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+#startExamBtn {
+    background: #1266d6;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#startExamBtn:hover {
+    background: #0b4fa8;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 700px) {
+    header {
+        padding: 0 20px;
+    }
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 30px 20px;
+    }
+}

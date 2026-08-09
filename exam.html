@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CBT Portal - Examination</title>
+
+    <link rel="stylesheet" href="exam.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>WAEC CBT Examination</h1>
+
+        <div class="timer">
+            Time Left: <span id="timer">30:00</span>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <div class="exam-container">
+
+
+            <section class="question-section">
+
+                <div class="question-number">
+                    Question <span id="questionNumber">1</span>
+                </div>
+
+                <h2 id="question">
+                    Loading question...
+                </h2>
+
+                <div id="options" class="options">
+                </div>
+
+
+                <div class="navigation">
+
+                    <button id="previousBtn">
+                        Previous
+                    </button>
+
+                    <button id="nextBtn">
+                        Next
+                    </button>
+
+                </div>
+
+            </section>
+
+
+
+            <aside class="question-panel">
+
+                <h3>Questions</h3>
+
+                <div id="questionNumbers">
+                </div>
+
+                <button id="submitBtn">
+                    Submit Examination
+                </button>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <script type="module" src="exam.js"></script>
+
+</body>
+
+</html>
